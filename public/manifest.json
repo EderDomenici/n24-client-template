@@ -1,0 +1,47 @@
+{
+  "name": "N24 - Catálogo Digital",
+  "short_name": "N24",
+  "description": "Catálogo digital para tabacarias com pedidos via WhatsApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#FF7043",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-placeholder.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-placeholder.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Produtos",
+      "short_name": "Produtos",
+      "description": "Navegar pelo catálogo de produtos",
+      "url": "/storefront"
+    },
+    {
+      "name": "Meu Carrinho",
+      "short_name": "Carrinho",
+      "description": "Ver itens no carrinho",
+      "url": "/cart"
+    }
+  ]
+}
